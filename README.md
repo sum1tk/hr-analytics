@@ -324,6 +324,6 @@ The report design and DAX in this repo are shared under the [MIT License](https:
 
 ## Author
 
-Built by **[Your Name]** — [LinkedIn](#) · [Portfolio](#)
+Built by **Sumit Kothari**
 
 *Feel free to open an issue or reach out with questions, feedback, or ideas for extending this dashboard.*
